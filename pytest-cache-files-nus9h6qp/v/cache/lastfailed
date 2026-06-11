@@ -1,0 +1,4 @@
+{
+  "tests/test_dependency_pinning.py::TestLoosePinning": true,
+  "tests/test_dependency_pinning.py::TestExactlyPinned": true
+}

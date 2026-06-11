@@ -1,0 +1,7 @@
+# Fixture: unpinned and loosely-pinned dependencies.
+# R003 should flag every line.
+torch>=2.0
+numpy
+scikit-learn~=1.3
+pandas>1.5
+tensorflow!=2.10  # exclusion only, not a pin

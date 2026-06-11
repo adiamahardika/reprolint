@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "reprolint"
+version = "0.1.0"
+description = "A linter for reproducibility issues in scientific Python code"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["linter", "reproducibility", "science", "machine-learning", "research"]
+dependencies = [
+    "click>=8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+]
+
+[project.scripts]
+reprolint = "reprolint.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["reprolint"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
